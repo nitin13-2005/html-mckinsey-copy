@@ -1,0 +1,870 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('fonts/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MyCustomFont2';
+  src: url('fonts/Quicksand-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.Navbar {
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  position: relative;   
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-image {
+  height: 45px;
+  width: auto;
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin-left: 40px;
+  margin-right: auto;
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.navList li {
+  color: black;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.navList li:hover {
+  color: #00bcd4;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: auto;
+}
+
+.SignOrSub {
+  color: black;
+  font-size: 13px;
+  margin: 0;
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.Search-icon {
+  color: black;
+  font-size: 25px;
+  cursor: pointer;
+  padding: 0;
+}
+
+@media (max-width: 1220px) {
+  .navList {
+    display: none;
+  }
+}
+
+@media (max-width: 770px) {
+  .SignOrSub {
+    display: none;
+  }
+
+}
+
+
+.navList li {
+  position: static; 
+    
+}
+
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100vw;           
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px 100px;     
+  height: 50vh;
+  display: none;
+  z-index: 999;
+  display: none;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.dropdown-menu a {
+  padding: 8px 0;
+  text-decoration: none;
+  color: black;
+  display: block;
+  font-size: 14px;
+  font-family: 'MyCustomFont2', sans-serif;
+}
+
+.dropdown-menu a:hover {
+  color: #00bcd4;
+}
+
+.navList li:hover .dropdown-menu {
+  display: flex;   
+}
+.navList li:hover i {
+  transform: rotate(180deg);
+}
+
+
+.navList li i {
+  transition: transform 0.3s ease;
+}
+.menu-icon {
+  font-size: 22px;
+  cursor: pointer;
+  color: black;
+}
+
+.side-drawer {
+  position: fixed;
+  top: 0;
+  left: -300px;
+  width: 280px;
+  height: 100vh;
+  background-color: white;
+  box-shadow: 4px 0 15px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.side-drawer.active {
+  left: 0;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.drawer-logo {
+  height: 40px;
+  width: auto;
+}
+
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.drawer-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.drawer-list li {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  font-family: 'MyCustomFont2', sans-serif;
+}
+
+.drawer-list li:hover {
+  color: #00bcd4;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+  display: none;
+  z-index: 999;
+}
+
+.overlay.active {
+  display: block;
+}
+
+
+
+/* feature css */
+
+
+body {
+  margin: 0;
+  background-color: white;
+}
+
+.feature-details-page {
+  width: 100%;
+  background: linear-gradient(to right, #ff7e00, #0f9d58);
+  display: flex;
+  justify-content: center;
+}
+
+.feature-details-content {
+  width: 90%;
+  min-height: 190vh;
+  position: relative;
+}
+
+
+.Title {
+  position: absolute;
+  top: 8%;
+  left: 17%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 60px;
+  font-family: Inter, sans-serif;
+  font-weight: 700;
+  font-family: 'MyCustomFont', sans-serif;
+
+}
+
+.Sub-Title {
+  position: absolute;
+  top: 13%;
+  left: 27%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 60px;
+  font-family: Inter, sans-serif;
+  font-weight: 700;
+  font-family: 'MyCustomFont', sans-serif;
+
+}
+
+.sub-text {
+  position: absolute;
+  top: 17%;
+  left: 1%;
+  right: 55%;
+  color: white;
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.Side-arrow {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #41515e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: absolute;
+  top: 17%;
+  left: 45%;
+}
+
+.Side-arrow:hover {
+  background-color: rgb(55, 100, 246);
+}
+
+.arrow-icon {
+  font-size: 50px;
+  color: #ffffff;
+}
+
+.CeoImg,
+.CompenyImg,
+.PersonImg,
+.ShapeImg,
+.BookImg {
+  position: absolute;
+  z-index: 2;
+}
+
+.CeoImg {
+  top: 27%;
+  left: 1%;
+  width: 370px;
+  height: 500px;
+}
+
+.CompenyImg {
+  top: 32%;
+  left: 29%;
+  width: 370px;
+  height: 400px;
+}
+
+.PersonImg {
+  top: 7%;
+  left: 57%;
+  width: 570px;
+  height: 755px;
+}
+
+.ShapeImg {
+  top: 69%;
+  left: 1%;
+  width: 370px;
+  height: 330px;
+}
+
+.BookImg {
+  top: 66%;
+  left: 29%;
+  width: 370px;
+  height: 420px;
+}
+
+.CeoImgs,
+.CompenyImgs,
+.Employee,
+.ShapeClass,
+.bookImgClass {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.podcastText,
+.articleText,
+.CaseStudyText,
+.ArticleText,
+.InterviewText {
+  position: absolute;
+  left: 15px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  z-index: 3;
+  font-family: 'MyCustomFont2', sans-serif;
+}
+
+.sub-podcast,
+.sub-article,
+.sub-Artical,
+.sub-Interview {
+  position: absolute;
+  left: 15px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  z-index: 3;
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.podcastText {
+  top: 78%;
+
+}
+
+.sub-podcast {
+  top: 84%;
+}
+
+.articleText {
+  top: 76%;
+}
+
+.sub-article {
+  top: 82%;
+}
+
+.CaseStudyText {
+  top: 4%;
+
+}
+
+.sub-Text {
+  position: absolute;
+  top: 7%;
+  left: 15px;
+  color: white;
+  font-size: 40px;
+  font-weight: 400;
+  z-index: 3;
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.ArticleText {
+  top: 70%;
+}
+
+.sub-Artical {
+  top: 78%;
+}
+
+.InterviewText {
+  top: 76%;
+}
+
+.sub-Interview {
+  top: 83%;
+}
+
+
+.EmailDiv {
+  position: absolute;
+  top: 70%;
+  left: 57%;
+  width: 570px;
+  height: 320px;
+  background-color: #41515e;
+  padding-top: 3%;
+  z-index: 2;
+}
+
+.EmailDiv h5 {
+  color: white;
+  text-align: center;
+  font-size: 22px;
+}
+
+.SubscribeBox {
+  display: flex;
+  align-items: center;
+  width: 80%;
+  height: 55px;
+  background-color: #3764f6;
+  padding: 0 15px 0 0;
+  margin-left: 10%;
+
+}
+
+.htag {
+  font-family: 'MyCustomFont2', sans-serif;
+
+}
+
+.EmailInput {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-family: 'MyCustomFont2', sans-serif;
+  padding-left: 20px;
+
+}
+
+.ArrowInside {
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+.Divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  margin: 25px auto 0;
+  color: white;
+}
+
+.Divider::before,
+.Divider::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background-color: white;
+}
+
+.Divider span {
+  padding: 0 12px;
+}
+
+.compenyBtn {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  margin-left: 11%;
+}
+
+.iconBtn {
+  width: 140px;
+  height: 40px;
+  border: 1px solid #fff;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.iconBtn p {
+  margin: 0;
+  color: white;
+}
+
+
+@media (max-width: 1199px) {
+
+  .feature-details-content {
+    min-height: auto;
+  }
+
+  .CeoImg,
+  .CompenyImg,
+  .PersonImg,
+  .ShapeImg,
+  .BookImg,
+  .EmailDiv {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-bottom: 25px;
+  }
+
+  .Title,
+  .Sub-Title,
+  .sub-text {
+    position: static;
+    transform: none;
+    margin-bottom: 10px;
+  }
+
+  .Side-arrow {
+    display: none;
+  }
+
+  .podcastText,
+  .articleText,
+  .CaseStudyText,
+  .ArticleText,
+  .InterviewText,
+  .sub-podcast,
+  .sub-article,
+  .sub-Artical,
+  .sub-Interview,
+  .sub-Text {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    padding: 10px 15px;
+    white-space: normal;
+    word-break: break-word;
+    line-height: 1.3;
+  }
+
+  .sub-Text {
+    font-size: clamp(20px, 4vw, 32px);
+  }
+}
+
+.iconBtn i {
+  color: #ffffff;
+}
+
+
+@media (max-width: 767px) {
+
+  .Title,
+  .Sub-Title {
+    font-size: 34px;
+  }
+
+  .EmailDiv {
+    padding: 20px;
+  }
+
+  .SubscribeBox {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .compenyBtn {
+    margin-left: 0;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .iconBtn i {
+    color: #ffffff;
+  }
+
+  .iconBtn {
+    width: 100%;
+  }
+}
+
+
+.white-logo {
+  filter: brightness(0) invert(1);
+}
+
+
+.mobile-swiper {
+  display: none;
+}
+
+.feature-swiper {
+  padding-bottom: 50px;
+}
+
+.feature-details-page .swiper-pagination-bullet {
+  background: #ffffff;
+  opacity: 0.4;
+}
+
+.feature-details-page .swiper-pagination-bullet-active {
+  background: #3764f6;
+  opacity: 1;
+}
+
+@media (max-width: 766px) {
+
+  .mobile-swiper {
+    display: block;
+    margin-top: 20px;
+  }
+
+  .CeoImg,
+  .CompenyImg,
+  .PersonImg,
+  .ShapeImg,
+  .BookImg {
+    display: none;
+  }
+
+  .feature-swiper .swiper-slide {
+    height: 420px;
+  }
+
+  .mobile-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .mobile-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .mobile-card .podcastText,
+  .mobile-card .articleText,
+  .mobile-card .CaseStudyText,
+  .mobile-card .ArticleText,
+  .mobile-card .InterviewText {
+    position: absolute;
+    bottom: 90px;
+    left: 15px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    z-index: 3;
+  }
+
+  .mobile-card .sub-podcast,
+  .mobile-card .sub-article,
+  .mobile-card .sub-Artical,
+  .mobile-card .sub-Interview {
+    position: absolute;
+    bottom: 30px;
+    left: 15px;
+    right: 15px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    z-index: 3;
+  }
+
+  .mobile-card .sub-Text {
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    right: 15px;
+    color: white;
+    font-size: clamp(22px, 5vw, 30px);
+    font-weight: 400;
+    line-height: 1.2;
+    z-index: 3;
+  }
+
+  .mobile-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+        rgba(0, 0, 0, 0.15),
+        rgba(0, 0, 0, 0.55));
+    z-index: 2;
+  }
+}
+
+.podcaste-page {
+  min-height: 170vh;
+  background: linear-gradient(to right, #ff7e00, #0f9d58);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+.podcaste-Name {
+  font-size: clamp(32px, 6vw, 70px);
+  color: white;
+  font-weight: 600;
+  font-family: 'MyCustomFont', sans-serif;
+
+}
+
+.listen-box {
+  border: 1px solid white;
+  padding: 8px 38px;
+  background-color: white;
+  color: black;
+  font-weight: 500;
+  font-size: clamp(14px, 1.5vw, 18px);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 200px;
+}
+
+.listen-box:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: translateX(4px);
+}
+
+.arrow {
+  margin-left: 8px;
+  font-size: clamp(16px, 2vw, 22px);
+}
+
+.swipePtag {
+  width: 70%;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.rowDiv {
+  display: flex;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.rowDiv>div {
+  padding: 0;
+  display: flex;
+}
+
+.swipe-notes {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #ffffff;
+  text-align: left;
+}
+
+.image-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.podcastName {
+  width: 80%;
+}
+
+.podcast-icons {
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.podcast-icons i {
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.podcast-icons .fa-spotify {
+  color: black;
+}
+
+.podcast-icons .fa-youtube {
+  color: black;
+}
+
+.podcast-icons i:hover {
+  transform: scale(1.2);
+}
+
+.podcast-swiper {
+  padding-bottom: 50px;
+}
+
+
+.podcast-swiper .swiper-pagination-bullet {
+  width: 24%;
+  height: 8px;
+  border-radius: 10px;
+  background: #ffffff;
+  opacity: 0.5;
+  transition: 0.3s ease;
+}
+
+.podcast-swiper .swiper-pagination-bullet-active {
+  width: 24%;
+  background: #3764f6;
+  opacity: 1;
+}
+
+.bullet-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: -15px;
+  font-size: 17px;
+  font-weight: 500;
+color: #ffffff;
+}
